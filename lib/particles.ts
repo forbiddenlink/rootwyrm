@@ -17,15 +17,7 @@ export const PARTICLE_COLOR_SCHEMES: Record<string, string[]> = {
 }
 
 export type ColorScheme =
-  | 'cosmic'
-  | 'neon'
-  | 'classic'
-  | 'psychedelic'
-  | 'toxic'
-  | 'ocean'
-  | 'fire'
-  | 'ice'
-  | 'energy'
+  'cosmic' | 'neon' | 'classic' | 'psychedelic' | 'toxic' | 'ocean' | 'fire' | 'ice' | 'energy'
 
 // Performance presets based on device capability
 export const PERFORMANCE_PRESETS = {
