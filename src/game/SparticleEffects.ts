@@ -25,14 +25,7 @@ export interface SparticleConfig {
 
 // Extended theme type including background themes
 export type SparticleTheme =
-  | 'cosmic'
-  | 'neon'
-  | 'classic'
-  | 'psychedelic'
-  | 'toxic'
-  | 'ocean'
-  | 'fire'
-  | 'ice'
+  'cosmic' | 'neon' | 'classic' | 'psychedelic' | 'toxic' | 'ocean' | 'fire' | 'ice'
 
 export class SparticleEffects {
   private container: HTMLElement | null = null
